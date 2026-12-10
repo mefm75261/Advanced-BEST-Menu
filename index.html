@@ -795,7 +795,7 @@ body::after {
 /* ══════════════════════════════════════════
    MAINTENANCE / TERMINALS FIXED BACKGROUND
 ══════════════════════════════════════════ */
-.pg-maint-bg,{
+.pg-maint-bg{
   background-size: contain;
   background-position: center center;
   background-attachment: fixed;
@@ -819,6 +819,12 @@ body::after {
 }
 @media (max-width:1150px) {
   .maint-mini-visual, .terminals-mini-visual { display:none; }
+}
+/* el header es la referencia de la ilustración: no puede salirse hacia el reporte */
+.pg-maint-bg .header { position:relative; }
+.pg-maint-bg .maint-mini-visual, .pg-maint-bg .terminals-mini-visual {
+  top:0; bottom:0; height:auto; max-height:100%;
+  background-position:center bottom;
 }
 .maint-mini-visual {
   background-image: url('gifs/hub-maintenance.svg');
@@ -1757,7 +1763,7 @@ body::after {
               <span class="sw-tp-text" style="display:none">TPG</span>
             </div>
 
-            <div class="sw-tp" id="sw-tp-KICT" onclick="swSelect('KICT')" title="KICT">
+            <!--<div class="sw-tp" id="sw-tp-KICT" onclick="swSelect('KICT')" title="KICT">
               <img src="img/kict logo.png" alt="KICT"
                 onerror="this.style.display='none';this.nextElementSibling.style.display='block';">
               <span class="sw-tp-text" style="display:none">KICT</span>
@@ -1766,7 +1772,7 @@ body::after {
               <img src="img/vctpl logo.png" alt="VCTPL"
                 onerror="this.style.display='none';this.nextElementSibling.style.display='block';">
               <span class="sw-tp-text" style="display:none">VCTPL</span>
-            </div>
+            </div>-->
 
             <div class="sw-tp" id="sw-tp-best" onclick="swSelect('best')" title="BEST">
               <img src="img/best-logo.png" alt="BEST"
@@ -2270,10 +2276,9 @@ document.addEventListener('keydown', e => {
 });
 /* ══ 6S — big box view switcher (Dashboard / Forms) ══ */
 function sixSwitchView(view) {
-  document.getElementById('six-frame-pbi').classList.toggle('hidden', view !== 'pbi');
-  document.getElementById('six-frame-mapas').classList.toggle('hidden', view !== 'mapas');
+  // Solo existe la vista Dashboard en el recuadro grande; Mapas 6S abre en otra pestaña
+  document.getElementById('six-pbi-view').classList.toggle('hidden', view !== 'pbi');
   document.getElementById('six-opt-pbi').classList.toggle('active', view === 'pbi');
-  document.getElementById('six-opt-mapas').classList.toggle('active', view === 'mapas');
 }
 /* ══ SW — CLASSIC / LIGHT (solo Actual Version y Frequency Deployment Control) ══ */
 const SW_STYLE_FRAMES = {
