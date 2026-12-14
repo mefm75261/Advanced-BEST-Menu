@@ -1049,6 +1049,12 @@ body::after {
 @media (min-width:1101px) and (max-height:560px) {
   .pg-fit .maint-bigbox { min-height:340px; }
 }
+/* ══ 6S — MODO ENFOQUE: el recuadro de Mapas 6S ocupa toda la ventana ══ */
+#pg-6s.six-focus .maint-bigbox { position:fixed; inset:0; z-index:900; min-height:0; border-radius:0; border:none; }
+#pg-6s.six-focus #six-maps-view { height:100%; }
+#pg-6s.six-focus .embed-frame { border-radius:0; }
+#six-maps-view:fullscreen { background:#060d1a; }
+#six-maps-view:fullscreen .embed-frame { height:100vh; border-radius:0; }
 </style>
 </head>
 <body>
@@ -2282,6 +2288,7 @@ document.addEventListener('keydown', e => {
 function sixSwitchView(view) {
   // Recuadro grande: Dashboard (Power BI) o Mapas 6S (interfaz propia en iframe)
   const maps = view === 'maps';
+  if (!maps) sixFocus(false);
   document.getElementById('six-pbi-view').classList.toggle('hidden', maps);
   document.getElementById('six-maps-view').classList.toggle('hidden', !maps);
   document.getElementById('six-opt-pbi').classList.toggle('active', !maps);
@@ -2291,6 +2298,19 @@ function sixSwitchView(view) {
     if (!f.getAttribute('src')) f.src = f.dataset.src;   // se carga solo la primera vez
   }
 }
+/* ══ 6S — Mapas 6S: modo enfoque y pantalla completa (los botones viven dentro de mapas-6s.html y avisan por postMessage) ══ */
+function sixFocus(on) {
+  document.getElementById('pg-6s').classList.toggle('six-focus', !!on);
+  if (!on) { try { document.getElementById('six-frame-maps').contentWindow.postMessage({ type: 'mapas6s-focus-off' }, '*'); } catch (e) {} }
+}
+window.addEventListener('message', e => {
+  const fr = document.getElementById('six-frame-maps');
+  if (!fr || e.source !== fr.contentWindow) return;
+  const d = e.data || {};
+  if (d.type === 'mapas6s-focus') document.getElementById('pg-6s').classList.toggle('six-focus', !!d.on);
+  if (d.type === 'mapas6s-fullscreen') { const v = document.getElementById('six-maps-view'); if (v.requestFullscreen) v.requestFullscreen(); }
+});
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && document.getElementById('pg-6s').classList.contains('six-focus')) sixFocus(false); });
 /* ══ SW — CLASSIC / LIGHT (solo Actual Version y Frequency Deployment Control) ══ */
 const SW_STYLE_FRAMES = {
   actual: { classic:'pbi-frame-actual', light:'pbi-frame-actual-light' },

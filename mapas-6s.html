@@ -222,6 +222,9 @@
   .more-btn,.chip,.seg button,.crit-item,.sg{transition:background .18s,color .18s,border-color .18s,transform .12s;}
   .more-btn:active,.chip:active,.seg button:active{transform:scale(.97);}
   .bar > i{animation:barGrow .6s cubic-bezier(.2,.8,.3,1) both;}
+  #focus-btn[hidden]{display:none;}
+  #focus-btn.on,#fs-btn.on{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);}
+  #fs-btn .i-fs-out{display:none;} #fs-btn.on .i-fs-out{display:block;} #fs-btn.on .i-fs-in{display:none;}
   .help-btn{font-weight:800;font-size:19px;color:var(--accent);border-color:var(--accent);background:var(--accent-soft);animation:helpPulse 1.4s ease-out 2;}
   .help-btn:hover{background:var(--accent);color:var(--accent-ink);}
   @keyframes helpPulse{0%{box-shadow:0 0 0 0 rgba(242,138,30,.8)}100%{box-shadow:0 0 0 14px rgba(242,138,30,0)}}
@@ -323,8 +326,9 @@
   #radar-log .rl{display:flex;align-items:center;gap:7px;padding:2px 9px 2px 3px;border-radius:999px;cursor:pointer;flex:0 0 auto;
        background:rgba(120,140,170,.16);border:1px solid transparent;font-size:12px;font-weight:700;}
   #radar-log .rl:hover,#radar-log .rl.hl{border-color:var(--accent);background:var(--accent-soft);}
-  #radar-log .rl.new{animation:rlIn .45s ease-out;}
-  @keyframes rlIn{from{transform:translateX(-14px);opacity:0;background:var(--accent);}to{transform:none;}}
+  #radar-log .rl.new{animation:rlIn 1s ease-out;}
+  @keyframes rlIn{0%{box-shadow:inset 0 0 0 2px var(--accent),0 0 12px var(--accent);background:var(--accent-soft);}100%{box-shadow:inset 0 0 0 2px transparent,0 0 0 transparent;}}
+  #radar-log .rl-list{scroll-behavior:smooth;}
   :root[data-theme="hud"] #radar-log .rl{border-radius:2px;}
   #radar-log .n{flex:0 0 19px;height:19px;border-radius:50%;display:grid;place-items:center;font-size:10.5px;color:#04101a;border:1.5px solid #fff;}
   #radar-log .nm{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
@@ -367,6 +371,8 @@
       <div id="filters-card"><div id="chips" class="chips"></div></div>
     </div>
     <div class="tools"><span id="demo-badge" class="badge" hidden title="Datos de ejemplo. Pega la URL de tu flujo en DATA_URL para ver datos reales.">Demo</span><span id="last-update"></span>
+    <button id="focus-btn" class="icon-btn" title="Modo enfoque: oculta el resto de la página (Esc para salir)" aria-label="Modo enfoque" hidden><svg viewBox="0 0 24 24"><path d="M4 9V5a1 1 0 0 1 1-1h4M15 4h4a1 1 0 0 1 1 1v4M20 15v4a1 1 0 0 1-1 1h-4M9 20H5a1 1 0 0 1-1-1v-4"/><circle cx="12" cy="12" r="2.5"/></svg></button>
+    <button id="fs-btn" class="icon-btn" title="Pantalla completa (F)" aria-label="Pantalla completa"><svg class="i-fs-in" viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg><svg class="i-fs-out" viewBox="0 0 24 24"><path d="M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5"/></svg></button>
     <button id="help-btn" class="icon-btn help-btn" title="¿Cómo funciona?" aria-label="Ayuda">?</button>
     <button id="theme-btn" class="icon-btn" title="Cambiar tema" aria-label="Cambiar tema">
       <svg class="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
@@ -435,16 +441,16 @@ const SVG_DIR = "img/";
 
 // "code" es el valor de la columna Terminal en tu lista. Un terminal con "children" muestra un subfiltro.
 const TERMINALS = [
-  { code: "ATI",  label: "ATI", logo: SVG_DIR + "ati_logo.png",  file: SVG_DIR + "Mapa_ATI_6s.svg"      },
-  { code: "FIT",  label: "FIT", logo: SVG_DIR + "fit_logo.png",  file: SVG_DIR + "Mapa_FIT.svg"         },
-  { code: "SVTI", label: "SVTI", logo: SVG_DIR + "svti_logo.png", file: SVG_DIR + "Mapa_SVTI_6S.svg"     },
-  { code: "SPC",  label: "SPC", logo: SVG_DIR + "spc_logo.png",  file: SVG_DIR + "Mapa_SPC_6s.svg"      },
-  { code: "STI",  label: "STI", logo: SVG_DIR + "sti_logo.png",  file: SVG_DIR + "Mapa_STI_6S.svg"      },
-  { code: "TMAZ", label: "TMAZ", logo: SVG_DIR + "tmaz_logo.png", file: SVG_DIR + "Mapa_TMAZ.svg"        },
-  { code: "TPG",  label: "TPG",  logo: SVG_DIR + "tpg_logo.png", children: [
-      { code: "TPG1", label: "1", file: SVG_DIR + "Mapa_TPG1_6s.svg" },
-      { code: "TPG2", label: "2", file: SVG_DIR + "Mapa_TPG2_6s.svg" },
-      { code: "TPG3", label: "3", file: SVG_DIR + "Mapa_TPG3_6s.svg" },
+  { code: "ATI",  label: "ATI", logo: SVG_DIR + "ati logo.png",  file: SVG_DIR + "Mapa_ATI_6s.svg"      },
+  { code: "FIT",  label: "FIT", logo: SVG_DIR + "fit logo.png",  file: SVG_DIR + "Mapa_FIT.svg"         },
+  { code: "SVTI", label: "SVTI", logo: SVG_DIR + "svti logo.png", file: SVG_DIR + "Mapa_SVTI_6S.svg"     },
+  { code: "SPC",  label: "SPC", logo: SVG_DIR + "spc logo.png",  file: SVG_DIR + "Mapa_SPC_6s.svg"      },
+  { code: "STI",  label: "STI", logo: SVG_DIR + "sti logo.png",  file: SVG_DIR + "Mapa_STI_6S.svg"      },
+  { code: "TMAZ", label: "TMAZ", logo: SVG_DIR + "tmaz logo.png", file: SVG_DIR + "Mapa_TMAZ.svg"        },
+  { code: "TPG",  label: "TPG",  logo: SVG_DIR + "tpg logo.png", children: [
+      { code: "TPG1", label: "1", file: SVG_DIR + "Mapa TPG1 6s.svg" },
+      { code: "TPG2", label: "2", file: SVG_DIR + "Mapa TPG2 6s.svg" },
+      { code: "TPG3", label: "3", file: SVG_DIR + "Mapa TPG3 6s.svg" },
   ]},
   { code: "ITI",  label: "ITI", logo: SVG_DIR + "iti_logo.png",  file: SVG_DIR + "Mapa_ITI_6S.svg" },
 ];
@@ -688,8 +694,36 @@ function helpHTML(){
     <div class="h-step"><i>5</i><span><b>Busca</b> un área por nombre y el mapa se acerca a ella. Rueda = zoom, arrastrar = mover, ⤢ = ver todo.</span></div>
     <div class="h-step"><i>6</i><span><b>El puntaje:</b> 6 S × 4 preguntas × 1 a 5 puntos = 120 puntos. El % es lo obtenido sobre 120.</span></div>
     <div class="h-step"><i>7</i><span><b>Temas:</b> el botón de arriba a la derecha alterna entre oscuro, claro y panel HUD. Un radar barre el mapa y va dejando encendidas las áreas con su puntaje, en una lista que se acumula. Al terminar la vuelta se ve todo completo unos segundos. Pasa el mouse por la lista o por un número para pausarlo (o usa ❚❚ / barra espaciadora). Busca un área o usa un filtro para verlas todas, y pulsa <b>Radar</b> para volver al barrido.</span></div>
+    <div class="h-step"><i>8</i><span><b>Enfoque y pantalla completa:</b> el botón de marco amplía el mapa dentro de la página (Esc para volver) y el de flechas lo lleva a pantalla completa (tecla F).</span></div>
   </div>`;
 }
+/* ---------- Modo enfoque y pantalla completa ---------- */
+const inFrame = window.parent !== window;
+let focusOn = false;
+function setFocus(on){
+  focusOn = !!on; $("focus-btn").classList.toggle("on", focusOn);
+  $("focus-btn").title = focusOn ? "Salir del modo enfoque (Esc)" : "Modo enfoque: oculta el resto de la página (Esc para salir)";
+  try{ window.parent.postMessage({ type: "mapas6s-focus", on: focusOn }, "*"); }catch(e){}
+}
+function toggleFullscreen(){
+  const d = document;
+  if (d.fullscreenElement){ d.exitFullscreen && d.exitFullscreen(); return; }
+  const el = d.documentElement;
+  (el.requestFullscreen ? el.requestFullscreen() : Promise.reject()).catch(() => {
+    // si el navegador no permite pantalla completa desde el iframe, se la pedimos a la página contenedora
+    try{ window.parent.postMessage({ type: "mapas6s-fullscreen" }, "*"); }catch(e){}
+  });
+}
+$("focus-btn").hidden = !inFrame;                  // el enfoque solo tiene sentido dentro de tu index
+$("focus-btn").addEventListener("click", () => setFocus(!focusOn));
+$("fs-btn").addEventListener("click", toggleFullscreen);
+document.addEventListener("fullscreenchange", () => $("fs-btn").classList.toggle("on", !!document.fullscreenElement));
+window.addEventListener("message", e => { if (e.data && e.data.type === "mapas6s-focus-off" && focusOn) setFocus(false); });
+document.addEventListener("keydown", e => {
+  if (/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement && document.activeElement.tagName)) return;
+  if (e.key === "Escape" && focusOn && $("modal").hidden){ setFocus(false); }
+  else if ((e.key === "f" || e.key === "F") && !e.ctrlKey && !e.metaKey && !e.altKey){ toggleFullscreen(); }
+});
 $("help-btn").addEventListener("click", () => { hideTip(); $("modal-body").innerHTML = helpHTML(); $("modal").hidden = false; });
 function closeModal(){ $("modal").hidden = true; }
 $("modal-close").addEventListener("click", closeModal);
@@ -1218,20 +1252,20 @@ document.addEventListener("mousedown", e => { if (!e.target.closest(".search-wra
 document.addEventListener("keydown", e => { if (e.key !== "Escape") return; if (!$("modal").hidden) closeModal(); else if (pinnedArea && document.activeElement !== $("search")) unpin(); });
 
 /* ---------- Radar (todos los temas) ----------
-   Ciclo acumulativo:  ESCANEO (el barrido va encendiendo y DEJANDO encendidas las áreas)
-                    →  COMPLETO (todo el mapa y la lista completa quedan visibles unos segundos)
-                    →  REINICIO (se apaga y vuelve a empezar).
+   Barrido CONTINUO, sin reinicios: la primera vuelta va encendiendo las áreas y la lista; después el barrido sigue girando
+   y cada pasada vuelve a "avivar" las áreas (que se atenúan despacio, sin apagarse del todo).
    Pasar el mouse por la lista o por una insignia pausa el radar para poder leer; el botón ❚❚ o la barra espaciadora también. */
 const RADAR_THEMES = ["dark", "light", "hud"];
 const SVGNS = "http://www.w3.org/2000/svg";
 let radarRAF = 0, radarG = null, radarSweep = null, radarBlips = [], radarC = { x: 0, y: 0 }, radarLast = 0;
-let radarEl = 0, radarTs = 0, radarRank = 0, radarCnt = null, radarPaused = false, radarHover = false, radarHdr = null, radarList = null, radarUpx = 0, radarLog = null;
-let radarTimes = { scan: 7000, hold: 7000, fade: 900 };
+let radarEl = 0, radarTs = 0, radarRank = 0, radarCnt = null, radarPaused = false, radarHover = 0, radarHdr = null, radarList = null, radarUpx = 0, radarLog = null;
+let radarLap = 8000;   // ms por vuelta
+const RADAR_FLOOR = 0.34;   // brillo mínimo de un área ya detectada
 const isHud = () => RADAR_THEMES.includes(document.documentElement.dataset.theme);
 const radarActive = () => isHud() && !radarReveal && !reduceMotion && !!svgEl && Object.keys(shapeByArea).length > 0;
 function mk(tag, attrs, style){ const e = document.createElementNS(SVGNS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (style) e.setAttribute("style", style); return e; }
 function radarTeardown(){ cancelAnimationFrame(radarRAF); radarRAF = 0; if (radarG){ if (radarG._lab) radarG._lab.remove(); radarG.remove(); radarG = null; }
-  if (radarLog){ radarLog.remove(); radarLog = null; } radarBlips = []; radarSweep = null; radarHover = false; }
+  if (radarLog){ radarLog.remove(); radarLog = null; } radarBlips = []; radarSweep = null; radarHover = 0; }
 function allShapes(){ return Object.values(shapeByArea).flat(); }
 function radarSync(){
   const on = radarActive();
@@ -1266,7 +1300,7 @@ function buildRadar(){
   const ordered = items.map(a => { let phi = Math.atan2(a.cy - c.y, a.cx - c.x); if (phi < 0) phi += Math.PI * 2; return Object.assign({ phi }, a); })
     .sort((x, y) => x.phi - y.phi);                                   // numeradas en el orden en que las alcanza el barrido
   const n = ordered.length;
-  radarTimes = { scan: Math.max(6500, Math.min(11000, 4000 + n * 120)), hold: Math.max(6500, Math.min(10000, 5000 + n * 60)), fade: 900 };
+  radarLap = Math.max(7000, Math.min(11000, 4500 + n * 110));
   // panel: encabezado con contadores + lista con scroll
   const log = document.createElement("div"); log.id = "radar-log";
   log.innerHTML = `<div class="rh"><b class="rh-t">RADAR</b><b class="rh-n">0/${n}</b><span class="rh-s">ESCANEANDO</span><button class="rh-p" title="Pausar / seguir (barra espaciadora)" aria-label="Pausar">❚❚</button><button class="rh-m" title="Minimizar / ampliar la lista" aria-label="Minimizar">–</button></div>
@@ -1278,7 +1312,7 @@ function buildRadar(){
   // la lista se acomoda del lado del mapa con menos áreas, para tapar lo mínimo
   const leftN = items.filter(a => a.cx < c.x).length; log.classList.toggle("right", leftN > items.length - leftN);
   radarHdr.p.addEventListener("click", () => { radarPaused = !radarPaused; radarHdr.p.textContent = radarPaused ? "▶" : "❚❚"; });
-  log.addEventListener("mouseenter", () => radarHover = true); log.addEventListener("mouseleave", () => radarHover = false);
+  log.addEventListener("mouseenter", () => radarHover++); log.addEventListener("mouseleave", () => radarHover = Math.max(0, radarHover - 1));
   radarBlips = ordered.map((a, i) => {
     const pct = pctByArea[a.name], col = colorFor(pct), cat = catOf(pct);
     const bg = mk("g", {});
@@ -1292,11 +1326,11 @@ function buildRadar(){
     row.innerHTML = `<b class="n" style="background:${col}">${i + 1}</b><span class="nm">${esc(a.name)}</span><em>${pct === null ? "S/D" : pct + "%"}</em>`;
     row.addEventListener("click", () => pinArea(a.name, true));
     row.addEventListener("mouseenter", () => bg.classList.add("hl")); row.addEventListener("mouseleave", () => bg.classList.remove("hl"));
-    dot.addEventListener("mouseenter", () => { radarHover = true; bg.classList.add("hl"); row.classList.add("hl"); if (row.style.display !== "none") row.scrollIntoView({ block: "nearest" }); });
-    dot.addEventListener("mouseleave", () => { radarHover = false; bg.classList.remove("hl"); row.classList.remove("hl"); });
+    dot.addEventListener("mouseenter", () => { radarHover++; bg.classList.add("hl"); row.classList.add("hl"); if (row.style.display !== "none") radarList.scrollTop = Math.max(0, row.offsetTop - radarList.clientHeight / 2); });
+    dot.addEventListener("mouseleave", () => { radarHover = Math.max(0, radarHover - 1); bg.classList.remove("hl"); row.classList.remove("hl"); });
     dot.addEventListener("click", () => pinArea(a.name, true));
     radarList.appendChild(row);
-    return { name: a.name, els: a.els, g: bg, halo, ring, dot, num, row, cat, cx: a.cx, cy: a.cy, phi: a.phi, tc: a.phi / (Math.PI * 2), lit: false, key: "", o: "" };
+    return { name: a.name, els: a.els, g: bg, halo, ring, dot, num, row, cat, idx: i, cx: a.cx, cy: a.cy, phi: a.phi, tc: a.phi / (Math.PI * 2), lit: false, lap: -1, key: "", o: "" };
   });
   mapBox.appendChild(log); radarLog = log;
   radarCnt = { good: 0, warn: 0, bad: 0, none: 0 }; radarRank = 0;
@@ -1316,52 +1350,48 @@ function layoutBlips(){
     b.num.setAttribute("font-size", fsz.toFixed(3)); b.num.setAttribute("y", (b.cy + fsz * 0.36).toFixed(3));
   });
 }
-function radarReset(){
-  radarBlips.forEach(b => { b.lit = false; b.key = ""; b.row.style.display = "none"; b.g.style.opacity = "0"; b.els.forEach(el => el.style.opacity = "0"); b.o = "0"; });
-  radarCnt = { good: 0, warn: 0, bad: 0, none: 0 }; radarRank = 0; radarHdr.n.textContent = "0/" + radarBlips.length; radarHdr.c.forEach(u => u.textContent = "0");
-  if (radarList) radarList.scrollTop = 0;
-}
 function radarTick(ts){
   radarRAF = requestAnimationFrame(radarTick);
   if (!radarSweep) return;
-  const dt = radarTs ? Math.min(100, ts - radarTs) : 0; radarTs = ts;
-  if (ts - radarLast < 32) { if (!(radarPaused || radarHover)) radarEl += dt; return; }
-  radarLast = ts;
-  const paused = radarPaused || radarHover;
+  const dt = radarTs ? Math.min(100, ts - radarTs) : 0; radarTs = ts;        // el reloj avanza con el tiempo real salvo en pausa
+  const paused = radarPaused || radarHover > 0;
   if (!paused) radarEl += dt;
+  if (ts - radarLast < 32) return;
+  radarLast = ts;
   layoutBlips();
-  const T = radarTimes, cycle = T.scan + T.hold + T.fade;
-  if (radarEl >= cycle){ radarEl = 0; radarReset(); }
-  const e = radarEl, TAU = Math.PI * 2;
-  const scanning = e < T.scan, holding = !scanning && e < T.scan + T.hold;
-  const galpha = e < T.scan + T.hold ? 1 : Math.max(0, 1 - (e - T.scan - T.hold) / T.fade);
-  const th = Math.min(1, e / T.scan) * TAU;
+  const TAU = Math.PI * 2, L = radarLap, t = radarEl;
+  const th = (t % L) / L * TAU;                                              // ángulo del barrido: gira siempre, sin saltos
   radarSweep.setAttribute("transform", `rotate(${(th * 180 / Math.PI).toFixed(2)} ${radarC.x} ${radarC.y})`);
-  radarSweep.style.opacity = scanning ? 1 : 0;
-  radarHdr.s.textContent = paused ? "PAUSA" : scanning ? "ESCANEANDO" : holding ? "COMPLETO" : "REINICIANDO";
+  radarHdr.s.textContent = paused ? "PAUSA" : (radarRank < radarBlips.length ? "ESCANEANDO" : "ACTIVO");
   radarLog.classList.toggle("paused", paused);
-  let changed = false;
+  let changed = false, follow = null;
   for (const b of radarBlips){
-    const tc = b.tc * T.scan, lit = e >= tc;
-    if (lit && !b.lit){                                   // recién detectada: entra a la lista y suma al contador
-      b.lit = true; radarRank++; radarCnt[b.cat]++; changed = true;
-      b.row.style.display = "flex"; b.row.style.order = -radarRank; b.row.classList.remove("new"); void b.row.offsetWidth; b.row.classList.add("new");
+    const tc = b.tc * L;
+    if (t < tc) continue;                                                   // aún no la alcanza el primer barrido
+    const lap = Math.floor((t - tc) / L), age = (t - tc) - lap * L;         // ms desde la última pasada del barrido
+    if (!b.lit){                                                            // primera detección: entra a la lista y suma al contador
+      b.lit = true; radarRank++; radarCnt[b.cat]++; changed = true; b.row.style.display = "flex";
     }
-    if (!b.lit) continue;
-    const age = e - tc, flash = Math.max(0, 1 - age / 1000);
-    const base = (scanning ? 0.78 + 0.22 * flash : 1) * galpha;
-    const o = base.toFixed(2), key = o + "|" + flash.toFixed(2);
+    if (lap !== b.lap){                                                     // el barrido pasó (otra vez) por esta área
+      b.lap = lap; b.row.classList.remove("new"); void b.row.offsetWidth; b.row.classList.add("new"); follow = b;
+    }
+    const fresh = Math.pow(1 - age / L, 1.7);                               // 1 recién pasado → 0 justo antes de la siguiente pasada
+    const flash = Math.max(0, 1 - age / 1000);
+    const o = (RADAR_FLOOR + (1 - RADAR_FLOOR) * fresh).toFixed(2), key = o + "|" + flash.toFixed(2);
     if (key === b.key) continue;
     b.key = key;
-    b.g.style.opacity = galpha.toFixed(2);
+    b.g.style.opacity = (0.45 + 0.55 * fresh).toFixed(2);
     b.ring.setAttribute("r", (radarUpx * (9 + (1 - flash) * 24)).toFixed(3));
     b.ring.style.strokeOpacity = flash.toFixed(2);
     if (o !== b.o){ b.o = o; b.els.forEach(el => el.style.opacity = o); }
-    b.row.style.opacity = galpha.toFixed(2);
   }
   if (changed){
     radarHdr.n.textContent = radarRank + "/" + radarBlips.length;
     ["good", "warn", "bad", "none"].forEach((k, i) => radarHdr.c[i].textContent = radarCnt[k]);
+  }
+  if (follow && !paused){                                                   // la lista sigue al barrido (si no la estás leyendo)
+    const want = follow.row.offsetTop - radarList.clientHeight * 0.55;
+    if (Math.abs(radarList.scrollTop - want) > 6 && radarList.scrollHeight > radarList.clientHeight) radarList.scrollTop = Math.max(0, want);
   }
 }
 document.addEventListener("keydown", e => {
