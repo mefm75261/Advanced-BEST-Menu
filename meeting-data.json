@@ -1956,20 +1956,82 @@
         "multi": true,
         "day": "",
         "times": [
-          "11:00"
+          "10:00"
         ],
         "status": "ok",
         "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20Latam/FIT/X-Functional?d=w1fc1edcf9e8046ffb363d38a7c9a0af9&csf=1&web=1&e=rPF87F",
         "ppt": ""
       },
       {
-        "name": "Operations",
+        "name": "Shift Change",
         "desc": "",
         "multi": false,
         "day": "",
         "times": [],
         "status": "undef",
+        "link": "",
+        "ppt": ""
+      },
+      {
+        "name": "Operations",
+        "desc": "",
+        "multi": false,
+        "day": "",
+        "times": ["09:00"],
+        "status": "ok",
         "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20Latam/FIT/Operations?d=wacaf6287c25143f7bc36895bdcf46381&csf=1&web=1&e=RklbUp",
+        "ppt": ""
+      },
+      {
+        "name": "Maintenance",
+        "desc": "",
+        "multi": false,
+        "day": "",
+        "times": ["09:00"],
+        "status": "ok",
+        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20Latam/FIT/Maintenance?d=w72aef6f9c8514e3386e64dcaa5adbb93&csf=1&web=1&e=XHgf2Q",
+        "ppt": ""
+      },
+      {
+        "name": "HSSE",
+        "desc": "",
+        "multi": false,
+        "day": "",
+        "times": ["08:30"],
+        "status": "ok",
+        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FOperationalExcellence%2FShared%20Documents%2FOperations%20Excellence%2FBEST%203%2E0%2F0%2E%20One%20set%20of%20Meetings%20%28Standard%20Work%29%2FRegion%20Latam%2FFIT%2FSecurity&p=true&share=cgoeBZadNQOiQY%2DPfhjwz3EtEgUDhCoVun6xhBFIfO3Khjgs5g",
+        "ppt": ""
+      }
+    ],
+    "weekly": [
+      {
+        "name": "Senior Management Meeting",
+        "desc": "",
+        "multi": true,
+        "day": "Wed",
+        "times": ["13:00"],
+        "status": "ok",
+        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20Latam/FIT/Senior%20Management%20Meeting?d=w0b71e808a9cb4dff8606047f4598fb72&csf=1&web=1&e=c1EDaF",
+        "ppt": ""
+      },
+      {
+        "name": "Operations",
+        "desc": "",
+        "multi": false,
+        "day": "Wed",
+        "times": ["14:30"],
+        "status": "ok",
+        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20Latam/FIT/Operations?d=wacaf6287c25143f7bc36895bdcf46381&csf=1&web=1&e=RklbUp",
+        "ppt": ""
+      },
+      {
+        "name": "Finance​",
+        "desc": "",
+        "multi": false,
+        "day": "Tue",
+        "times": ["09:30"],
+        "status": "undef",
+        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FOperationalExcellence%2FShared%20Documents%2FOperations%20Excellence%2FBEST%203%2E0%2F0%2E%20One%20set%20of%20Meetings%20%28Standard%20Work%29%2FRegion%20Latam%2FFIT%2FFinance&p=true&share=cgq0rLN8qoIRSLZjg6A6Q4hyEgUDNQH5stkCXEf%2DZ4rihGGjkQ",
         "ppt": ""
       },
       {
@@ -1980,72 +2042,40 @@
         "times": [],
         "status": "undef",
         "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20Latam/FIT/Maintenance?d=w72aef6f9c8514e3386e64dcaa5adbb93&csf=1&web=1&e=XHgf2Q",
-        "ppt": ""
-      }
-    ],
-    "weekly": [
-      {
-        "name": "Senior Management Meeting",
-        "desc": "",
-        "multi": true,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20Latam/FIT/Senior%20Management%20Meeting?d=w0b71e808a9cb4dff8606047f4598fb72&csf=1&web=1&e=c1EDaF",
-        "ppt": ""
-      },
-      {
-        "name": "Operations",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20Latam/FIT/Operations?d=wacaf6287c25143f7bc36895bdcf46381&csf=1&web=1&e=RklbUp",
-        "ppt": ""
-      },
-      {
-        "name": "Finance",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20Latam/FIT/Finance?d=w7cb3acb482aa4811b66383a03a438872&csf=1&web=1&e=1RH5lP",
         "ppt": ""
       },
       {
         "name": "Customer Service",
         "desc": "",
         "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20Latam/FIT/Customer%20Service?d=w6ae2553378724aabbcfe08e6cb8027b1&csf=1&web=1&e=JDQwsf",
-        "ppt": ""
-      },
-      {
-        "name": "Maintenance",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20Latam/FIT/Maintenance?d=w72aef6f9c8514e3386e64dcaa5adbb93&csf=1&web=1&e=XHgf2Q",
-        "ppt": ""
-      },
-      {
-        "name": "HSSE",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20Latam/FIT/HSSE?d=wecddf634373848f28cb4cdfd6bbdf6c8&csf=1&web=1&e=6fQ680",
+        "day": "Mon",
+        "times": ["14:00"],
+        "status": "ok",
+        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FOperationalExcellence%2FShared%20Documents%2FOperations%20Excellence%2FBEST%203%2E0%2F0%2E%20One%20set%20of%20Meetings%20%28Standard%20Work%29%2FRegion%20Latam%2FFIT%2FCustomer%20Service&p=true&share=cgozVeJqcnirSrz%2DCObLgCexEgUDceWRZim8b99qEt2zaewqKw",
         "ppt": ""
       }
     ],
     "monthly": [
+      {
+        "name": "TPM",
+        "desc": "",
+        "multi": false,
+        "day": "",
+        "times": [],
+        "status": "ok",
+        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20Latam/FIT/TPM?d=w7ded54792ce847258dff27e4159b2fa8&csf=1&web=1&e=VwTc4d",
+        "ppt": ""
+      },
+      {
+        "name": "Senior Management Meeting",
+        "desc": "",
+        "multi": true,
+        "day": "1st Week",
+        "times": ["11:00"],
+        "status": "ok",
+        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20Latam/FIT/Senior%20Management%20Meeting?d=w0b71e808a9cb4dff8606047f4598fb72&csf=1&web=1&e=c1EDaF",
+        "ppt": ""
+      },
       {
         "name": "Operations",
         "desc": "",
@@ -2060,316 +2090,10 @@
         "name": "Maintenance",
         "desc": "",
         "multi": false,
-        "day": "",
+        "day": "2nd Wed",
         "times": [],
         "status": "undef",
         "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20Latam/FIT/Maintenance?d=w72aef6f9c8514e3386e64dcaa5adbb93&csf=1&web=1&e=XHgf2Q",
-        "ppt": ""
-      },
-      {
-        "name": "HSSE",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20Latam/FIT/HSSE?d=wecddf634373848f28cb4cdfd6bbdf6c8&csf=1&web=1&e=6fQ680",
-        "ppt": ""
-      },
-      {
-        "name": "Senior Management Meeting",
-        "desc": "",
-        "multi": true,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20Latam/FIT/Senior%20Management%20Meeting?d=w0b71e808a9cb4dff8606047f4598fb72&csf=1&web=1&e=c1EDaF",
-        "ppt": ""
-      },
-      {
-        "name": "TPM",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20Latam/FIT/TPM?d=w7ded54792ce847258dff27e4159b2fa8&csf=1&web=1&e=VwTc4d",
-        "ppt": ""
-      }
-    ]
-  },
-  "KICT": {
-    "daily": [
-      {
-        "name": "Cross Functional",
-        "desc": "",
-        "multi": true,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20-%20India/Kandla/X-functional?d=wd2254041391d4555beff7fe674c76071&csf=1&web=1&e=a1TvOy",
-        "ppt": ""
-      },
-      {
-        "name": "Operations",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20-%20India/Kandla/Operations?d=we8e3993657dd4aae9f8554c90bc71b24&csf=1&web=1&e=UmMa6p",
-        "ppt": ""
-      },
-      {
-        "name": "Safety",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20-%20India/Kandla/HSSE?d=w58dea5e8fbdc40189c6b12629e2f130f&csf=1&web=1&e=KFOvO6",
-        "ppt": ""
-      },
-      {
-        "name": "Maintenance",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20-%20India/Kandla/Maintenance?d=wa704c93b28eb4b3fa5930daa72ecd296&csf=1&web=1&e=E5Kluk",
-        "ppt": ""
-      },
-      {
-        "name": "Shift Change",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20-%20India/Kandla/Shift%20Change?d=w3e1b45cec8464dafb7e983acc6fae192&csf=1&web=1&e=3cLGTf",
-        "ppt": ""
-      }
-    ],
-    "weekly": [
-      {
-        "name": "Senior Management Meeting",
-        "desc": "",
-        "multi": true,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20-%20India/Kandla/Senior%20Management%20Meeting?d=w22745e21be2941fab3c3f603554e43f3&csf=1&web=1&e=MAfMta",
-        "ppt": ""
-      },
-      {
-        "name": "Operations",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20-%20India/Kandla/Operations?d=we8e3993657dd4aae9f8554c90bc71b24&csf=1&web=1&e=UmMa6p",
-        "ppt": ""
-      },
-      {
-        "name": "Safety",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20-%20India/Kandla/HSSE?d=w58dea5e8fbdc40189c6b12629e2f130f&csf=1&web=1&e=KFOvO6",
-        "ppt": ""
-      },
-      {
-        "name": "Maintenance",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20-%20India/Kandla/Maintenance?d=wa704c93b28eb4b3fa5930daa72ecd296&csf=1&web=1&e=E5Kluk",
-        "ppt": ""
-      },
-    ],
-    "monthly": [
-      {
-        "name": "Senior Management Meeting",
-        "desc": "",
-        "multi": true,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20-%20India/Kandla/Senior%20Management%20Meeting?d=w22745e21be2941fab3c3f603554e43f3&csf=1&web=1&e=MAfMta",
-        "ppt": ""
-      },
-      {
-        "name": "Operations",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20-%20India/Kandla/Operations?d=we8e3993657dd4aae9f8554c90bc71b24&csf=1&web=1&e=UmMa6p",
-        "ppt": ""
-      },
-      {
-        "name": "Safety",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20-%20India/Kandla/HSSE?d=w58dea5e8fbdc40189c6b12629e2f130f&csf=1&web=1&e=KFOvO6",
-        "ppt": ""
-      },
-      {
-        "name": "Maintenance",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20-%20India/Kandla/Maintenance?d=wa704c93b28eb4b3fa5930daa72ecd296&csf=1&web=1&e=E5Kluk",
-        "ppt": ""
-      },
-    ]
-  },
-  "VCTPL": {
-    "daily": [
-      {
-        "name": "Cross Functional",
-        "desc": "",
-        "multi": true,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20-%20India/Vizag/X-Functional?d=wc968db28db9a435ea4b027cfb534a986&csf=1&web=1&e=ED4eY5",
-        "ppt": ""
-      },
-      {
-        "name": "Operations",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20-%20India/Vizag/Operations?d=wd7054fd723aa4726a608e5c0b707ccf8&csf=1&web=1&e=B45rXO",
-        "ppt": ""
-      },
-      {
-        "name": "Safety",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20-%20India/Vizag/Safety?d=wd3184acf078146c4b267dfd8c9ac7cf1&csf=1&web=1&e=2PTPtQ",
-        "ppt": ""
-      },
-      {
-        "name": "Maintenance",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20-%20India/Vizag/Maintenance?d=w0af576e98ecd4a489b99708d1e858b4c&csf=1&web=1&e=k3rtbR",
-        "ppt": ""
-      },
-      {
-        "name": "Shift Change",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20-%20India/Vizag/Shift%20Change?d=w2d748333b757494cafd778f716bb6afb&csf=1&web=1&e=IVljmx",
-        "ppt": ""
-      }
-    ],
-    "weekly": [
-      {
-        "name": "Senior Management Meeting",
-        "desc": "",
-        "multi": true,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20-%20India/Vizag/Senior%20Management%20Meeting?d=w61a6056cff7b452a9555ff355d1a3522&csf=1&web=1&e=q2opVr",
-        "ppt": ""
-      },
-      {
-        "name": "Operations",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20-%20India/Vizag/Operations?d=wd7054fd723aa4726a608e5c0b707ccf8&csf=1&web=1&e=B45rXO",
-        "ppt": ""
-      },
-      {
-        "name": "Safety",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20-%20India/Vizag/Safety?d=wd3184acf078146c4b267dfd8c9ac7cf1&csf=1&web=1&e=2PTPtQ",
-        "ppt": ""
-      },
-      {
-        "name": "Maintenance",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20-%20India/Vizag/Maintenance?d=w0af576e98ecd4a489b99708d1e858b4c&csf=1&web=1&e=k3rtbR",
-        "ppt": ""
-      }
-    ],
-    "monthly": [
-      {
-        "name": "Senior Management Meeting",
-        "desc": "",
-        "multi": true,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20-%20India/Vizag/Senior%20Management%20Meeting?d=w61a6056cff7b452a9555ff355d1a3522&csf=1&web=1&e=q2opVr",
-        "ppt": ""
-      },
-      {
-        "name": "Operations",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20-%20India/Vizag/Operations?d=wd7054fd723aa4726a608e5c0b707ccf8&csf=1&web=1&e=B45rXO",
-        "ppt": ""
-      },
-      {
-        "name": "Safety",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20-%20India/Vizag/Safety?d=wd3184acf078146c4b267dfd8c9ac7cf1&csf=1&web=1&e=2PTPtQ",
-        "ppt": ""
-      },
-      {
-        "name": "Maintenance",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20-%20India/Vizag/Maintenance?d=w0af576e98ecd4a489b99708d1e858b4c&csf=1&web=1&e=k3rtbR",
         "ppt": ""
       }
     ]
@@ -2378,263 +2102,5 @@
     "daily": [],
     "weekly": [],
     "monthly": []
-  },
-  "TUTI": {
-    "daily": [
-      {
-        "name": "Cross Functional",
-        "desc": "",
-        "multi": true,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20Europe/TUTI/X-Functional?d=w3513d413548c4b65bc9939d644e840db&csf=1&web=1&e=3jsjrC",
-        "ppt": ""
-      },
-      {
-        "name": "Operations",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20Europe/TUTI/Operations?d=w3024160a42904954a9a227a36120ece1&csf=1&web=1&e=d3qAGY",
-        "ppt": ""
-      },
-      {
-        "name": "Commercial",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20Europe/TUTI/Commercial?d=wa25660db8cb940c487ef14ee0f85c049&csf=1&web=1&e=GRHxlx",
-        "ppt": ""
-      },
-      {
-        "name": "Finance",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20Europe/TUTI/Finance?d=we8c205d6e3d1440e89bdeb7f20fb48ed&csf=1&web=1&e=grU5Ic",
-        "ppt": ""
-      },
-      {
-        "name": "HR & Admin",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20Europe/TUTI/HR%20%26%20Admin?d=we534080ceb7945d9adf684c1decbbead&csf=1&web=1&e=ghp3IZ",
-        "ppt": ""
-      },
-      {
-        "name": "Safety",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20Europe/TUTI/Safety?d=w889ef0da298d4cc8a41f1ac531cadbbe&csf=1&web=1&e=yJCcDc",
-        "ppt": ""
-      },
-      {
-        "name": "Maintenance",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20Europe/TUTI/Maintenance?d=wad008212b0b544a5a34fe73dc7ddded1&csf=1&web=1&e=6fTVqU",
-        "ppt": ""
-      },
-      {
-        "name": "Security",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20Europe/TUTI/Security?d=w281ae15031024f4b86f6f637858bf8c6&csf=1&web=1&e=h3i6OA",
-        "ppt": ""
-      },
-      {
-        "name": "Shift Change",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20Europe/TUTI/Shift%20Change?d=w5f05c1324b7f44df8e8021676fb908c4&csf=1&web=1&e=yrwc2C",
-        "ppt": ""
-      }
-    ],
-    "weekly": [
-      {
-        "name": "Senior Management Meeting",
-        "desc": "",
-        "multi": true,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20Europe/TUTI/Senior%20Management%20Meeting?d=w8a2e738d3f0349a8b1b2a92fc86b8c0b&csf=1&web=1&e=BLGs6g",
-        "ppt": ""
-      },
-      {
-        "name": "Operations",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20Europe/TUTI/Operations?d=w3024160a42904954a9a227a36120ece1&csf=1&web=1&e=d3qAGY",
-        "ppt": ""
-      },
-      {
-        "name": "Commercial",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20Europe/TUTI/Commercial?d=wa25660db8cb940c487ef14ee0f85c049&csf=1&web=1&e=GRHxlx",
-        "ppt": ""
-      },
-      {
-        "name": "Finance",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20Europe/TUTI/Finance?d=we8c205d6e3d1440e89bdeb7f20fb48ed&csf=1&web=1&e=grU5Ic",
-        "ppt": ""
-      },
-      {
-        "name": "HR & Admin",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20Europe/TUTI/HR%20%26%20Admin?d=we534080ceb7945d9adf684c1decbbead&csf=1&web=1&e=ghp3IZ",
-        "ppt": ""
-      },
-      {
-        "name": "Safety",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20Europe/TUTI/Safety?d=w889ef0da298d4cc8a41f1ac531cadbbe&csf=1&web=1&e=yJCcDc",
-        "ppt": ""
-      },
-      {
-        "name": "Maintenance",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20Europe/TUTI/Maintenance?d=wad008212b0b544a5a34fe73dc7ddded1&csf=1&web=1&e=6fTVqU",
-        "ppt": ""
-      },
-      {
-        "name": "Security",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20Europe/TUTI/Security?d=w281ae15031024f4b86f6f637858bf8c6&csf=1&web=1&e=h3i6OA",
-        "ppt": ""
-      }
-    ],
-    "monthly": [
-      {
-        "name": "Senior Management Meeting",
-        "desc": "",
-        "multi": true,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20Europe/TUTI/Senior%20Management%20Meeting?d=w8a2e738d3f0349a8b1b2a92fc86b8c0b&csf=1&web=1&e=BLGs6g",
-        "ppt": ""
-      },
-      {
-        "name": "Operations",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20Europe/TUTI/Operations?d=w3024160a42904954a9a227a36120ece1&csf=1&web=1&e=d3qAGY",
-        "ppt": ""
-      },
-      {
-        "name": "Commercial",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20Europe/TUTI/Commercial?d=wa25660db8cb940c487ef14ee0f85c049&csf=1&web=1&e=GRHxlx",
-        "ppt": ""
-      },
-      {
-        "name": "Finance",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20Europe/TUTI/Finance?d=we8c205d6e3d1440e89bdeb7f20fb48ed&csf=1&web=1&e=grU5Ic",
-        "ppt": ""
-      },
-      {
-        "name": "HR & Admin",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20Europe/TUTI/HR%20%26%20Admin?d=we534080ceb7945d9adf684c1decbbead&csf=1&web=1&e=ghp3IZ",
-        "ppt": ""
-      },
-      {
-        "name": "Safety",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20Europe/TUTI/Safety?d=w889ef0da298d4cc8a41f1ac531cadbbe&csf=1&web=1&e=yJCcDc",
-        "ppt": ""
-      },
-      {
-        "name": "Maintenance",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20Europe/TUTI/Maintenance?d=wad008212b0b544a5a34fe73dc7ddded1&csf=1&web=1&e=6fTVqU",
-        "ppt": ""
-      },
-      {
-        "name": "Security",
-        "desc": "",
-        "multi": false,
-        "day": "",
-        "times": [],
-        "status": "undef",
-        "link": "https://strenaterminals.sharepoint.com/:f:/r/sites/OperationalExcellence/Shared%20Documents/Operations%20Excellence/BEST%203.0/0.%20Standard%20Work/Region%20Europe/TUTI/Security?d=w281ae15031024f4b86f6f637858bf8c6&csf=1&web=1&e=h3i6OA",
-        "ppt": ""
-      }
-    ]
   }
 }

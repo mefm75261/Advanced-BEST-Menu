@@ -1588,6 +1588,10 @@ body::after {
               allowfullscreen></iframe>
           </div>
         </div>
+        <!-- MAPAS 6S: interfaz propia (archivo mapas-6s.html, misma carpeta que este index; SVG y logos en img/) -->
+        <div id="six-maps-view" class="hidden" style="flex:1;display:flex;flex-direction:column;min-height:0;">
+          <iframe class="embed-frame" id="six-frame-maps" src="" data-src="mapas-6s.html" title="Mapas 6S" allowfullscreen></iframe>
+        </div>
       </div>
       <!-- SIDE OPTIONS -->
       <div class="maint-opt-col">
@@ -1603,11 +1607,11 @@ body::after {
           <div class="maint-opt-title">Forms</div>
           <div class="maint-opt-sub">6S Evaluation Survey</div>
         </div>
-        <div class="maint-opt-btn" onclick="window.open('https://app.powerbi.com/groups/me/reports/175b3ea5-4e12-421d-becd-4d7247ccea9d/c3182cb9e49a380fe159?experience=power-bi','_blank')">
+        <div class="maint-opt-btn" id="six-opt-maps" onclick="sixSwitchView('maps')">
           <img class="maint-opt-bg" src="gifs/gif 6s pbi.gif" alt="" onerror="this.style.display='none'">
           <i class="ti ti-map"></i>
           <div class="maint-opt-title">Mapas 6S</div>
-          <div class="maint-opt-sub">Power BI Fabric · Mapas 6S</div>
+          <div class="maint-opt-sub">Interactive Maps · 6S by Area</div>
         </div>
         <div class="maint-opt-btn" onclick="downloadFile('contents/6S System.pptx','6S System.pptx')">
           <img class="maint-opt-bg" src="gifs/gif content.gif" alt="" onerror="this.style.display='none'">
@@ -2276,9 +2280,16 @@ document.addEventListener('keydown', e => {
 });
 /* ══ 6S — big box view switcher (Dashboard / Forms) ══ */
 function sixSwitchView(view) {
-  // Solo existe la vista Dashboard en el recuadro grande; Mapas 6S abre en otra pestaña
-  document.getElementById('six-pbi-view').classList.toggle('hidden', view !== 'pbi');
-  document.getElementById('six-opt-pbi').classList.toggle('active', view === 'pbi');
+  // Recuadro grande: Dashboard (Power BI) o Mapas 6S (interfaz propia en iframe)
+  const maps = view === 'maps';
+  document.getElementById('six-pbi-view').classList.toggle('hidden', maps);
+  document.getElementById('six-maps-view').classList.toggle('hidden', !maps);
+  document.getElementById('six-opt-pbi').classList.toggle('active', !maps);
+  document.getElementById('six-opt-maps').classList.toggle('active', maps);
+  if (maps) {
+    const f = document.getElementById('six-frame-maps');
+    if (!f.getAttribute('src')) f.src = f.dataset.src;   // se carga solo la primera vez
+  }
 }
 /* ══ SW — CLASSIC / LIGHT (solo Actual Version y Frequency Deployment Control) ══ */
 const SW_STYLE_FRAMES = {
